@@ -1,0 +1,211 @@
+body{
+    user-select: none;
+    margin: 0;
+    overflow: hidden;
+    background-color: black;
+}
+@font-face {
+  font-family: pixel1;
+  src: url(SummerPixel22Regular-jE0W7.ttf);
+}
+.back{
+  top: -5px;
+  position: absolute;
+  display: flex;
+  overflow: hidden;
+  z-index: -1;
+}
+
+.bg{
+  margin-left: -2px;
+  height: 375px;
+  width: 705px;
+  background-image: url("bg2.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+
+.container{
+    font-family: pixel1;
+    width: 700px;
+    height: 350px;
+    background-color: transparent;
+    overflow: hidden;
+    position: fixed;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%) scale(var(--scale, 1));
+}
+.h1{
+    text-align: center;
+    font-size: 70px;
+    margin-top: 100px;
+    color: white;
+}
+.h3{
+    text-align: center;
+    font-size: 40px;
+    margin-top: -50px;
+    color: white;
+}
+.again{
+  text-align: center;
+  font-size: 25px;
+  margin-top: -30px;
+  color: white;
+}
+.h4, .H4{
+    position: absolute;
+    color: white;
+    left: 20px;
+    top: 0px;
+}
+.H4{
+  top: 20px;
+}
+.red{
+    width: 30px;
+    height: 40px;
+    position: absolute;
+    bottom: 30px;
+    left: 220px;
+}
+.green, .green1, .green2{
+    position: absolute;
+    width: 30px;
+    height: 40px;
+    right: -50px;
+    bottom: 30px;
+}
+.img, .img1, .img2{
+    width: 70px;
+    height: 70px;
+    margin: -20px 0px 0px -10px;
+    background: url(Background.gif);
+    background-repeat: no-repeat;
+    background-size: contain;
+    mix-blend-mode: screen;
+}
+.green1{
+    right: -400px;
+}
+.green2{
+    right: -750px;
+}
+.player{
+    height: 80px;
+    width: 80px;
+    margin: -20px 0px 0px -20px;
+    background: url(player.gif);
+    background-repeat: no-repeat;
+    background-size: contain;
+    mix-blend-mode: normal;
+}
+.coin{
+  position: absolute;
+  bottom: 50px;
+  right: -175px;
+  height: 15px;
+  width: 15px;
+}
+.coin-img{
+  height: 19px;
+  width: 19px;
+  margin: -2px 0px 0px -2px;
+  background: url(coin.gif);
+  background-repeat: no-repeat;
+  background-size: contain;
+  mix-blend-mode: normal;
+}
+
+.play{
+  position: absolute;
+ /* transform: translate(-50%, -50%);
+  top: 50%;
+  left: 50%;
+  */
+  font-weight: bold;
+  font-family: pixel1;
+  font-size: 50px;
+  display: grid;
+  place-items: center;
+  place-content: center;
+  color: white;
+  background-color: transparent;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  
+}
+.play1{
+  font-size: 20px;
+}
+.menu{
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  height: 85px;
+  width: 110px;
+  background: url(board.png);
+  background-size: contain;
+  background-repeat: no-repeat;
+  color: burlywood;
+  padding: 30px 20px;
+  font-size: 30px;
+  visibility: hidden;
+}
+
+.sound{
+  margin-top: 12px;
+}
+
+.Music, .Sound {
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  height: 40px;
+  width: 40px;
+  background: url(sound.png);
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+.Sound{
+  top: 60px;
+}
+.button{
+  position: absolute;
+  right: 35px;
+  top: 100px;
+  height: 15px;
+  width: 80px;
+  z-index: 1;
+  text-align: center;
+  padding: 5px 0px 10px 0px;
+}
+.jump-btn{
+  width: 700px;
+  height: 180px;
+  background-color: transparent;
+  position: absolute;
+  left: 0px;
+  bottom: 0px;
+}
+.setting {
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  height: 40px;
+  width: 40px;
+  background: url(menu.png);
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+.restart{
+    width: 700px;
+    height: 350px;
+    background-color: transparent;
+    visibility: hidden;
+    position: absolute;
+    top:0px;
+}
